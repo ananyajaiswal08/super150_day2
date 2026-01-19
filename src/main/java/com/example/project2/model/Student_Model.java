@@ -4,11 +4,16 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class Student_Model {
-    private int id
+    private int id;
     private String name;
     private String email;
-    public Student_model(){
+    public Student_Model(){
 
+    }
+    public Student_Model (int id, String name ,String email){
+        this.id=id;
+        this.name=name;
+        this.email=email;
     }
 
     public int getId() {
